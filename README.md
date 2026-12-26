@@ -4,12 +4,12 @@
 
 <p align="center">
   <img src="./assets/about-refined.png" alt="About me" width="100%"><br>
-  <img src="./assets/about-handwritten.png" alt="Frontend, interfaces and automation. React, TypeScript, Python, Rust." width="100%">
+  <img src="./assets/about-clear-young-v2.png" alt="Young software developer. React, TypeScript, Python, Rust." width="100%">
 </p>
 
 <p align="center">
   <img src="./assets/projects.png" alt="Projects" width="100%"><br>
-  <a href="https://github.com/QuarcLight/QuarcLight"><img src="./assets/project-handwritten.png" alt="QuarcLight — Minecraft Java Edition launcher, in development." width="100%"></a><br>
+  <a href="https://github.com/QuarcLight/QuarcLight"><img src="./assets/project-clear-v2.png" alt="QuarcLight — Minecraft Java Edition launcher, in development." width="100%"></a><br>
   <a href="https://github.com/QuarcLight/QuarcLight"><img src="./assets/clear-repository.png" alt="Repository" width="33.3333%"></a><a href="https://github.com/QuarcLight/roadmap"><img src="./assets/clear-roadmap.png" alt="Roadmap" width="33.3333%"></a><a href="https://discord.gg/8RdsDNWYTj"><img src="./assets/clear-discord.png" alt="Discord community" width="33.3333%"></a>
 </p>
 
