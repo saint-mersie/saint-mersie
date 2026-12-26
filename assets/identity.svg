@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="saint mersie — independent developer">
+  <rect x="0" y="0" width="880" height="210" fill="#000000"/>
+  <text x="44" y="43" fill="#FFFFFF" font-family="monospace" font-size="17" font-weight="500" letter-spacing="2">INDEPENDENT DEVELOPER</text>
+  <text x="40" y="140" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="81" font-weight="700" letter-spacing="-5">saint mersie.</text>
+  <path d="M44 163H836" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="44" y="190" fill="#FFFFFF" font-family="monospace" font-size="16" letter-spacing="1">SOFTWARE / INTERFACES / SYSTEMS</text>
+</svg>
