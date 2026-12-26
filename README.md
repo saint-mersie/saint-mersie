@@ -3,29 +3,22 @@
 </p>
 
 <p align="center">
-  <img src="./assets/about.png" alt="About me" width="100%">
+  <img src="./assets/about.png" alt="About me" width="100%"><br>
+  <img src="./assets/about-copy.svg" alt="Frontend and software development. Interfaces, automation and building things that work. React, TypeScript, Python, Rust." width="100%">
 </p>
-
-**Hey, I’m Mersie.** I like building software that looks good, feels fast and works the way it should.
-
-My interests lie in frontend engineering, interface design, automation and software systems.
-
-**Tools I work with:** React · TypeScript · Python · Rust
 
 <p align="center">
-  <img src="./assets/projects.png" alt="Projects" width="100%">
+  <img src="./assets/projects.png" alt="Projects" width="100%"><br>
+  <a href="https://github.com/QuarcLight/QuarcLight"><img src="./assets/project-copy.svg" alt="QuarcLight, in development. Independent Minecraft Java Edition launcher. Performance, reliability and player control." width="100%"></a><br>
+  <a href="https://github.com/QuarcLight/QuarcLight"><img src="./assets/link-source.svg" alt="Repository" width="32%"></a>
+  <a href="https://github.com/QuarcLight/roadmap"><img src="./assets/link-roadmap.svg" alt="Roadmap" width="32%"></a>
+  <a href="https://discord.gg/8RdsDNWYTj"><img src="./assets/link-community.svg" alt="Discord community" width="32%"></a>
 </p>
-
-### [QuarcLight](https://github.com/QuarcLight/QuarcLight)
-
-An independent Minecraft Java Edition launcher in development. We're building around three priorities: performance, reliability and giving players more control over their game.
-
-[Repository](https://github.com/QuarcLight/QuarcLight) &nbsp; · &nbsp; [Public roadmap](https://github.com/QuarcLight/roadmap) &nbsp; · &nbsp; [Discord community](https://discord.gg/8RdsDNWYTj)
 
 <p align="center">
-  <img src="./assets/elsewhere.png" alt="Find me" width="100%">
+  <img src="./assets/elsewhere.png" alt="Find me" width="100%"><br>
+  <img src="./assets/find-copy.svg" alt="Follow my work and join the community" width="100%"><br>
+  <a href="https://github.com/saint-mersie"><img src="./assets/link-github.svg" alt="GitHub" width="32%"></a>
+  <a href="https://github.com/QuarcLight"><img src="./assets/link-organization.svg" alt="QuarcLight" width="32%"></a>
+  <a href="https://discord.gg/8RdsDNWYTj"><img src="./assets/link-community.svg" alt="Discord" width="32%"></a>
 </p>
-
-**Let's connect.**
-
-Follow my work on [GitHub](https://github.com/saint-mersie) or find the QuarcLight team on [Discord](https://discord.gg/8RdsDNWYTj).
